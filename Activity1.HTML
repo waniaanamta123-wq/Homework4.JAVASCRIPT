@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Introduction to Objects in JavaScript</title>
+</head>
+<body>
+    <h1>Introduction to Objects in JavaScript</h1>
+    <div class="box">
+        <h2>Sum of Arguments</h2>
+        <p id="sumResult"></p>
+    </div>
+    <div class="box">
+        <h2>Trigonometric Values</h2>
+        <p id="trigResult"></p>
+    </div>
+    <script>
+        function sumNumbers(a, b, c) {
+            return a + b + c;
+        }
+        let sum = sumNumbers(10, 20, 30);
+        document.getElementById("sumResult").innerHTML =
+            "Sum of 10, 20 and 30 is: " + sum;
+        let degree = 30;
+        let radian = degree * (Math.PI / 180);
+        let sinValue = Math.sin(radian);
+        let cosValue = Math.cos(radian);
+        let tanValue = Math.tan(radian);
+        document.getElementById("trigResult").innerHTML =
+            "Angle: " + degree + "°<br>" +
+            "Sin: " + sinValue.toFixed(2) + "<br>" +
+            "Cos: " + cosValue.toFixed(2) + "<br>" +
+            "Tan: " + tanValue.toFixed(2);
+    </script>
+</body>
+</html>
